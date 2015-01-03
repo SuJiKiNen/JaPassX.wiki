@@ -31,8 +31,10 @@ if(frameCount-1>=line.startTime && frameCount-1<line.endTime) {
 
 notice that Processing frameCount start with 1.
 
-or you can use Time.shift(ass,-ass.lines.get(0).startTime+1) function to shift the time
-
+or you can use time shift function to shift the time
+```
+Time.shift(ass,-ass.lines.get(0).startTime+1) 
+```
 3,even parser support space value which set by ass style,Processing don't have a way to control text space,but you can still do spacing with per character,this would be a little annoying.
 
 4,use PGraphics to create rgba image sequence,basic writing frame.
