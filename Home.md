@@ -1,4 +1,4 @@
-###HOW TO　USE IT
+###HOW TO USE IT
 JaPassX don't use standard Processing library template,you have to manual make it work with Processing.In windows,you can put the jar file in "C:\Users\YourUserName\Documents\Processing\libraries\JaPassX\library"
 if the folder not exist,create it,or you can just drop the jar file to your sketch.
 
