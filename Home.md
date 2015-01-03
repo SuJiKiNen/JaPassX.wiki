@@ -22,7 +22,7 @@ void setup(){
 }
 ```
 
-2,JapassX all time base on the frame,which means that the first frame is zero,it start time is 0,and end time will be 1,but this is in format [0,1),so you can use this way to judge current frame wheather in range of line,syl,char.
+2,JapassX all time unit are base on the frame,which means that the first frame is zero,it start time is 0,and end time will be 1,but this is in format [0,1),so you can use this way to judge current frame wheather in range of line,syl,char.
 ```
 if(frameCount-1>=line.startTime && frameCount-1<line.endTime) {
     do something here.
@@ -30,6 +30,8 @@ if(frameCount-1>=line.startTime && frameCount-1<line.endTime) {
 ```
 
 notice that Processing frameCount start with 1.
+
+or you can use Time.shift(ass,-ass.lines.get(0).startTime+1) function to shift the time
 
 3,even parser support space value which set by ass style,Processing don't have a way to control text space,but you can still do spacing with per character,this would be a little annoying.
 
