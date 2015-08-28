@@ -56,3 +56,5 @@ void draw(){
   pg.save(filename);
 }
 ```
+5,the images saved with black background,you can use After Effects to replace it with a transparent background,
+there is a lot tutorials,Google for it.
